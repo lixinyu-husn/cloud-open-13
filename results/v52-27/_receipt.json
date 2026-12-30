@@ -1,0 +1,23 @@
+{
+  "id": "v52-27",
+  "status": "failed",
+  "started_at": "2026-12-30T03:31:23+00:00",
+  "finished_at": "2026-12-30T03:31:23+00:00",
+  "duration_sec": 0.06,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 11036
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-13/cloud-open-13/results/v52-27/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"web_archive_movies\", \"category\": \"video\", \"base\": \"https://archive.org/advancedsearch.php?q=mediatype%3Amovies+AND+{q}&fl[]=identifier,title,description&rows=100&page={p}&output=json\", \"kind\": \"json_path\", \"path\": \"response.docs\", \"regex\": {\"id\": \"identifier\", \"title\": \"title\", \"summary\": \"description\", \"url\": \"identifier\"}, \"fields\": {}, \"queries\": [\"AI\", \"science\", \"documentary\"], \"pages\": 3, \"cloud\": true, \"bot\": false, \"prefix\": \"\", \"opts\": {}, \"note\": \"\"}\n                                                                                                                                                                                                                                                                                                                                                                                                                                              ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
