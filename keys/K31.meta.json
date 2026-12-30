@@ -1,0 +1,21 @@
+{
+  "key_id": "K31",
+  "generation": 1,
+  "salt": "e2f6d27b8fec841201284a238adb783d",
+  "owner_name": "wxl",
+  "owner_uid": "d1fff612-937d-4b03-b6d0-eb0bfb0ad8f5",
+  "base_fp": "cebfb0573447",
+  "server_repo": "lixinyu-husn/cloud-open-13",
+  "envelope": "keys/K31-gen1.enc",
+  "cron": "30 */2 * * *",
+  "concurrency_group": "eternal-K31",
+  "triad_group": "T11",
+  "triad_role": "A",
+  "peers": [
+    "K32",
+    "K33",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
